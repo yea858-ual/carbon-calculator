@@ -1,0 +1,5 @@
+﻿id_region;nombre_region;intensidad_carbono_kg_kwh
+1;España;0.25
+2;Europa;0.30
+3;USA;0.40
+4;Global;0.50

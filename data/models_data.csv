@@ -1,0 +1,12 @@
+﻿id_modelo;nombre_modelo;proveedor;parametros;kwh_por_millon_tokens;fecha_actualizacion
+1;GPT-J 6B;OpenAI;6B;9.45;07/01/2025
+2;GPT-Neo 2.7B;EleutherAI;2.7B;4.9;07/01/2025
+3;GPT-Neo 1.3B;EleutherAI;1.3B;2.25;07/01/2025
+4;GPT-2;OpenAI;1.5B;2.25;07/01/2025
+5;GPT-Neo 125M;EleutherAI;0.125B;1.25;07/01/2025
+6;GPT-4;OpenAI;1T;7.2;07/01/2025
+7;GPT-3;OpenAI;175B;4.9;07/01/2025
+8;Gemini;Google;137B;0.24;07/01/2025
+9;Claude 3;Haiku,Anthropic;175B;0.22;07/01/2025
+10;PaLM 2;Google;340B;0.35;07/01/2025
+;;;;;
