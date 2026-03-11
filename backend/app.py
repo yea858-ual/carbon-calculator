@@ -4,8 +4,18 @@ from typing import List
 from backend.calculations import calculate_co2, get_equivalences
 from backend.database import get_all_models, get_all_regions, get_model_by_id, get_region_factor, get_region_id, log_calculation
 from datetime import datetime
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(title="Carbon Calculator API")
+
+from fastapi.middleware.cors import CORSMiddleware
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 # ===========================
 # MODELO DE REQUEST
